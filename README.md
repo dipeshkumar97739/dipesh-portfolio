@@ -14,6 +14,5 @@ I'm **Dipesh Kumar**, a Senior Software Developer based in **Dwarka, Delhi** wit
 ## Connect
 
 - **Email:** [dipeshkumar.info@gmail.com](mailto:dipeshkumar.info@gmail.com)
-- **Phone:** +91-9318412651
 - **LinkedIn:** [linkedin.com/in/dipeshkumar-903552252](https://www.linkedin.com/in/dipeshkumar-903552252)
 - **GitHub:** [github.com/dipeshkumar97739](https://github.com/dipeshkumar97739)
