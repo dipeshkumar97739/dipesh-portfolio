@@ -8,7 +8,7 @@ I'm **Dipesh Kumar**, a Senior Software Developer based in **Dwarka, Delhi** wit
 
 - **Languages & Frameworks:** PHP, TypeScript, JavaScript, Python, Laravel, CodeIgniter 3, Node.js, NestJS, Vue.js, Nuxt
 - **Databases & Messaging:** PostgreSQL, MySQL, MongoDB, ClickHouse, DynamoDB, BigQuery, Redis, Kafka, RabbitMQ, AWS SQS
-- **Cloud & DevOps:** AWS, Docker, Kubernetes, Serverless, CI/CD, Nginx
+- **Cloud & DevOps:** AWS, Docker, Serverless, CI/CD, Nginx
 - **AI / ML & Data:** RAG, MCP, LLM Integration, Model Fine-Tuning, Airbyte
 
 ## Connect
